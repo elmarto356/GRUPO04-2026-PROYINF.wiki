@@ -1,0 +1,19 @@
+
+
+Objetivos
+
+
+Objetivo principal:
+Optimizar el proceso de préstamos de consumo mediante un sistema 100% digital. Suprimiendo por completo los procesos presenciales, mejorando la accesibilidad y promoviendo la cantidad de solicitudes a través de campañas digitales, logrando una disminución en un 70% el tiempo promedio de tramitación de un crédito.
+
+Objetivos específicos:
+Disminuir los tiempos de evaluación crediticia mediante un sistema de scoring automatizado y reglas de admisión, obteniendo resultados consistentes con los estándares del banco.
+
+
+Mejorar la experiencia del cliente en la simulación y solicitud de créditos mediante una interfaz digital intuitiva y campañas de difusión, aumentando el porcentaje de usuarios que completan la solicitud tras usar el simulador.
+
+
+Asegurar la validez y la seguridad del proceso mediante autenticación biométrica y Clave Única, evitando fraudes y garantizando la legalidad de las firmas electrónicas.
+
+
+
