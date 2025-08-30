@@ -19,4 +19,12 @@ Mejorar la experiencia del cliente en la simulación y solicitud de créditos me
 Asegurar la validez y la seguridad del proceso mediante autenticación biométrica y Clave Única, evitando fraudes y garantizando la legalidad de las firmas electrónicas.
 
 
+Actores relevantes:
+
+1) Usuario el cual hace la simulación y solicita el crédito
+2) Sistema De Simulacion
+3) Sistema de Solicitud
+
+
+
 
