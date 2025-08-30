@@ -24,6 +24,8 @@ Actores relevantes:
 1) Usuario el cual hace la simulación y solicita el crédito
 2) Sistema De Simulacion
 3) Sistema de Solicitud
+4) Sistema de revisión de antecedentes 
+
 
 
 
