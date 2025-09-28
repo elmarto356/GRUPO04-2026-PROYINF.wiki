@@ -22,10 +22,11 @@ Asegurar la validez y la seguridad del proceso mediante autenticación biométri
 
 Actores relevantes:
 
-1) Usuario el cual hace la simulación y solicita el crédito
-2) Sistema De Simulacion
-3) Sistema de Solicitud
-4) Sistema de revisión de antecedentes 
+1) Cliente/Usuario
+2) Sistema De Pago
+3) Sistema de Antecedentes Externos
+4) Entidad Certificadora
+5) Banco/Entidad Financiera
 
 
 
