@@ -1,1 +1,1 @@
-![IMG_0578](https://github.com/user-attachments/assets/f166b983-cf0f-4c70-8036-0d01e3a2eae4)
+<img width="927" height="608" alt="diagrama de contexto final" src="https://github.com/user-attachments/assets/1833f2f2-30fe-445c-82c3-9e50d744b732" />
