@@ -40,5 +40,6 @@ Criterio de Aceptación 2: Dado un cliente en la página de registro de perfil, 
 
 Esta historia es clave ya que permite validar la calidad de los registros de los clientes
 
-<img width="847" height="540" alt="image" src="https://github.com/user-attachments/assets/8ca25778-409a-44a0-94e7-8a6d3529daf1" />
+<img width="857" height="548" alt="image" src="https://github.com/user-attachments/assets/10574b56-04ca-41cb-aa60-fef8f4eed69c" />
+
 
