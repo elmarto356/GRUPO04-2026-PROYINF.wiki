@@ -2,7 +2,9 @@ Historias de usuario
 
 H.U. 1
 
-1. Titulo: Cliente Descripción: Como cliente quiero simular mi crédito para ver cuanto dinero debo pagar 
+1. Titulo: 
+
+Descripción: Como cliente quiero simular mi crédito para ver cuanto dinero debo pagar 
 
 Criterios de aceptación 1: Dado el usuario simulando su crédito, cuando ingresa monto de interés y cuotas de interés, entonces el sistema debe calcular y entregar el valor referente al input del usuario 
 
@@ -14,7 +16,9 @@ Esta historia de usuario es clave debido a que el "enganche" principal para que 
 
 H.U. 2
 
-2. Titulo: Cliente Descripción: Como cliente quiero solicitar el crédito con los valores del simulador para comenzar el tramite con los valores que simule 
+2. Titulo: 
+
+Descripción: Como cliente quiero solicitar el crédito con los valores del simulador para comenzar el tramite con los valores que simule 
 
 Criterios de aceptación 1: Dado el usuario probando los valores en el simulador, cuando solicita su crédito mediante un botón, entonces el sistema procede a comenzar el flujo de solicitud de crédito con los valores del simulador 
 
@@ -23,3 +27,18 @@ Criterios de aceptación 2: Dado el usuario ya preparado para iniciar el tramite
 Esta historia es clave debido a que el usuario no va a tener que perder tiempo en otra pestaña, podrá comenzar con su solicitud de crédito directamente con un botón, verificando que los montos son los que el desea
 
 <img width="969" height="371" alt="image" src="https://github.com/user-attachments/assets/a518f3f3-49b0-471b-aaf6-e46f6ba83c50" />
+
+H.U. 3
+
+3. Titulo:
+
+Descripción: Como cliente, quiero crear mi perfil básico con datos personales para poder identificarme en el sistema 
+
+Criterio de Aceptación 1: Dado un cliente nuevo, cuando completa todos los campos obligatorios (nombre, apellido, email, teléfono) con datos válidos se le creara el perfil con un ID único y en pantalla se mostrara un mensaje de creación exitosa 
+
+Criterio de Aceptación 2: Dado un cliente en la página de registro de perfil, cuando intenta crear el perfil dejando campos obligatorios vacíos o con formato inválido (ej: email sin @) Entonces el sistema muestra mensajes de error en el campo problemático y no permite la creación del perfil 
+
+Esta historia es clave ya que permite validar la calidad de los registros de los clientes
+
+<img width="847" height="540" alt="image" src="https://github.com/user-attachments/assets/8ca25778-409a-44a0-94e7-8a6d3529daf1" />
+
