@@ -2,14 +2,14 @@ Historias de usuario
 
 H.U. 1 : Simulacion de credito por el cliente
 
-<img width="729" height="326" alt="image" src="https://github.com/user-attachments/assets/758ffe6f-0035-48df-9555-09e35e136d5a" />
+<img width="647" height="410" alt="image" src="https://github.com/user-attachments/assets/b36edf1c-1b1b-49fd-a6c9-2e6f7b486502" />
 
 H.U. 2 : Solicitud de Credito desde el simulador
 
-<img width="969" height="371" alt="image" src="https://github.com/user-attachments/assets/a518f3f3-49b0-471b-aaf6-e46f6ba83c50" />
+<img width="865" height="516" alt="image" src="https://github.com/user-attachments/assets/7e9bbad5-f37a-4d81-93f1-2a0837502899" />
 
 H.U. 3 : Creacion del perfil del cliente
 
-<img width="857" height="548" alt="image" src="https://github.com/user-attachments/assets/10574b56-04ca-41cb-aa60-fef8f4eed69c" />
+<img width="829" height="421" alt="image" src="https://github.com/user-attachments/assets/0ac0a3a9-4b7c-418c-a0e2-196a62df3de7" />
 
 
