@@ -1,5 +1,3 @@
-# API's Principales
-
 ## API de Login
 
 * Endpoint: /api/auth
