@@ -21,6 +21,7 @@ Logramos hacer el Login, Registro, Simulacion de credito y Solicitud de credito,
 Parcialmente
 
 Hubo cosas que no supimos bien como implementar, como el Scoring, firma digiral, etc. 
+Pero se logro avanzar con el nucleo principal del proyecto, que es brindar comodidad al momento de simular y pedir un credito de consumo lo mas inmediatamente posible
 
 ## Factores que influyeron en el resultado
 
