@@ -4,6 +4,8 @@ Elementos trabajados
 * [SEMAT](SEMAT)
 * [Historias de Usuario](Historias-de-Usuario)
 
+***
+
 **2025**
 * [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Dominio](Modelo-de-dominio)
@@ -35,8 +37,3 @@ Actores relevantes:
 3) Sistema de Antecedentes Externos
 4) Entidad Certificadora
 5) Banco/Entidad Financiera
-
-
-
-
-
