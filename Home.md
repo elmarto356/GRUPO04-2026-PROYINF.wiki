@@ -2,7 +2,7 @@ Elementos trabajados
 
 **2026**
 * [SEMAT](SEMAT)
-* [Historias de Usuario](HISTORIAS-DE-USUARIO)
+* [Historias de Usuario](Historias-de-Usuario)
 
 **2025**
 * [Diagrama de Contexto](Diagrama-de-Contexto)
