@@ -31,7 +31,7 @@ _Forma de trabajo, y Equipo._
 # Alphas Prioritarios
 
 ### Requerimientos
-* Es vital tener claro lo necesario para no dar un paso omitido o una decision errónea, que le podria costar tanto como al cliente como a la empresa bancaria dando el préstamo.
+* Es vital tener claro todo lo necesario para no dar un paso omitido o una decision errónea, que le podria costar tanto como al cliente como a la empresa bancaria dando el préstamo.
 ### Interesados
 * Dado a que los stakeholders y los requerimientos van de la mano, es importantísimo considerarlos en todo momento y estar pendiente a su influencia en el proyecto.
 ### Sistema de Software
