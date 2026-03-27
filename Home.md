@@ -1,5 +1,10 @@
 Elementos trabajados
+
+**2026**
 * [SEMAT](SEMAT)
+* [Historias de Usuario](HISTORIAS-DE-USUARIO)
+
+**2025**
 * [Diagrama de Contexto](Diagrama-de-Contexto)
 * [Modelo de Dominio](Modelo-de-dominio)
 * [Diagramas de Secuencias](Diagramas-de-Secuencia)
