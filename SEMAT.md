@@ -10,21 +10,21 @@ _Forma de trabajo, y Equipo._
 * Estado: Involucrados
   * En el estado actual el stakeholder principal está cada vez más activo e involucrado con feedback al proyecto, comunicando sus expectativas y en este semestre comunicando los cambios relevantes que busca para el proyecto.
 ### Requisitos
-* Estado: Acotado
-  * ...
+* Estado: Concebido
+  * Falta la gestión de requerimientos establecida de manera formal, aunque no hay un esquema de priorización se entiende que lo primordial es el flujo del cliente que crea cuenta/inicia sesión y solicita su crédito
 ### Sistema de Software
 * Estado: Demostrable
-  * ...
+  * En general el inicio de sesión y creación de cuenta funcionan de manera correcta, y no hay problemas de rendimiento, y existe el sistema MVC, por lo cual esta firme en este
 ### Equipo
 * Estado: Formado
   * Dado que se realizó una nueva incorporación al equipo de trabajo, aún queda coordinar el método de trabajo que tendremos, esto incluyendo a su vez presentarnos y explicar lo que se ha desarrollado por el momento en el proyecto. Pese a esto hay compromiso por parte de todos y se ha definido un medio oficial para comunicarnos.
 
 ### Trabajo
-* Estado: Bajo Control
-  * ...
+* Estado: Iniciado
+  * No hay aun un plan establecido de cosas empezar a desarrollar o que cosas seguir, pero ya tenemos la prioridad clara en que lo principal es el cliente pidiendo el crédito el sistema de cobros o de notificación es secundario, pero tenemos resultados requeridos claros, restricciones de los limites los cuales debe abarcar el software
 ### Forma de Trabajo
-* Estado: En uso
-  * ...
+* Estado: Fundación Establecida
+  * ya hay varias herramientas establecidas, vamos a usar ciertas librerías y Git, pero aun no generamos estrategias o practicas para el desarrollo de tareas, o sistema de comprobación de flujo para los cambios al código, pero hay varias herramientas y frameworks que ya tenemos fijas y que no van a cambiar, como sabeos que todos sabemos usar docker y algunos aun no estan del todo familiarizado con javascript/node, 
 
 ***
 
