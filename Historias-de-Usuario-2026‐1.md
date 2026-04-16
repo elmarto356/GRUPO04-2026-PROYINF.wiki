@@ -16,9 +16,10 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 * Criterios de Aceptación: 
 
 
-### HU 2: Captura digital de cédula de identidad
-* Estimación:
-* Descripción: Como cliente, quiero escanear mi cédula de identidad con la cámara o subir una foto, para que el sistema extraiga automáticamente mis datos personales (RUT, nombre, fecha de nacimiento) sin tener que escribirlos manualmente.
+### HU 2: Captura digital de documentos
+* Estimación: 8 Story Points
+* Descripción: Como cliente, quiero escanear o subir mis documentos (cédula de identidad, liquidaciones de sueldo, certificados AFP y contrato de trabajo) para que el sistema extraiga automáticamente mis datos personales y financieros, para evitar errores de tipeo y agilizar el proceso de solicitud.
+* Criterios de aceptación:
 
 ### HU 3: 
 * Estimación:
