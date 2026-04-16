@@ -19,16 +19,23 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 ### HU 2: Captura digital de documentos
 * Estimación: 8 Story Points
 * Descripción: Como cliente, quiero escanear o subir mis documentos (cédula de identidad, liquidaciones de sueldo, certificados AFP y contrato de trabajo) para que el sistema extraiga automáticamente mis datos personales y financieros, para evitar errores de tipeo y agilizar el proceso de solicitud.
+* Vínculo:
 * Criterios de aceptación:
 
-### HU 3: 
+### HU 3: Validación y completado manual de datos faltantes
 * Estimación:
-* Descripción:
+* Descripción: Como cliente, quiero que el sistema valide los documentos escaneados y me permita completar manualmente los datos que no pudo capturar, para asegurar que mi solicitud tenga toda la información correcta antes de enviarla.
+* Vínculo:
+* Criterios de aceptación:
 
 ### HU 4: 
 * Estimación:
 * Descripción:
+* Vínculo:
+* Criterios de aceptación:
 
 ### HU 5: 
 * Estimación:
 * Descripción:
+* Vínculo:
+* Criterios de aceptación:
