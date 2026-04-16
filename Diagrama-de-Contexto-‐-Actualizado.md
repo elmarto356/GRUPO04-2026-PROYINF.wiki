@@ -5,9 +5,9 @@
 1. Simulación clásica / recomendada*
 Se refiere a los dos tipos de resultados que el sistema le devuelve al usuario, dependiendo de la modalidad elegida:
 
-- Clásica: El sistema entrega una tabla con opciones básicas de plazo y cuota, calculadas estrictamente en base al monto que el cliente pidió manualmente.
+- Clásica: El sistema entrega una tabla con opciones básicas de plazo y cuota, calculadas en base al monto que el cliente pidió manualmente.
 
-- Recomendada (Nueva): El sistema entrega una oferta proactiva y personalizada. Al cruzar los datos manuales del cliente (como sueldo) con su historial financiero externo, el sistema le sugiere el monto óptimo a pedir, el plazo ideal y le informa su probabilidad de aprobación antes de enviar la solicitud formal.
+- Recomendada (Nueva): El sistema entrega una oferta personalizada. Al combinar los datos manuales del cliente (como sueldo) con su historial financiero externo, el sistema le sugiere el monto óptimo a pedir, el plazo ideal y le informa su probabilidad de aprobación antes de enviar la solicitud formal.
 
 2. Solicita validación de identidad y de la firma digital*
 
