@@ -16,9 +16,9 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 * Criterios de Aceptación: 
 
 
-### HU 2: 
+### HU 2: Captura digital de cédula de identidad
 * Estimación:
-* Descripción:
+* Descripción: Como cliente, quiero escanear mi cédula de identidad con la cámara o subir una foto, para que el sistema extraiga automáticamente mis datos personales (RUT, nombre, fecha de nacimiento) sin tener que escribirlos manualmente.
 
 ### HU 3: 
 * Estimación:
