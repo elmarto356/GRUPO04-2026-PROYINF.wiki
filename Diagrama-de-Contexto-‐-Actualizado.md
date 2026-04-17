@@ -2,6 +2,10 @@
 
 ## NOTAS
 
+El cambio en el Diagrama de Contexto se debe a que el sistema dejó de ser un simple 'recibidor de formularios' para automatizar mucho más el flujo. Se agrega la lectura automática de documentos, agilizando el proceso de ingreso de datos personales y se hace un énfasis en revisar el historial financiero del cliente para armar una oferta a su medida antes de querer simular.
+
+***
+
 1. Simulación clásica / recomendada*
 Se refiere a los dos tipos de resultados que el sistema le devuelve al usuario, dependiendo de la modalidad elegida:
 
