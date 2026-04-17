@@ -12,8 +12,10 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 ### HU 1: Sugerencia condiciones optimas
 * Estimación: 5 Story Points.
 * Descripción: Como cliente, quiero que el simulador me sugiera monto y plazo recomendado según mi perfil financiero para obtener una experiencia mas personalizada y realista.
-* Vínculo: Post-it 
+* Vínculo: 
 * Criterios de Aceptación: 
+1. Dado que el cliente ingresa su sueldo, cuando solicita la sugerencia, entonces el sistema debe destacar un plazo donde la cuota no supere el 25% de su sueldo líquido.
+2. Dado que el cliente elige un monto mayor al sugerido, cuando realiza la simulación, entonces el sistema debe mostrar un mensaje de advertencia sobre el aumento del riesgo de aprobación.
 
 
 ### HU 2: Captura digital de documentos
@@ -28,14 +30,19 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 * Vínculo:
 * Criterios de aceptación:
 
-### HU 4: 
-* Estimación:
-* Descripción:
+### HU 4: Generacion de carpeta digital
+* Estimación: 3 story points
+* Descripción: Como cliente, quiero que todos mis documentos se compilen en una sola carpeta digital para agilizar el proceso de solicitud y evitar el re-envío de archivos.
 * Vínculo:
-* Criterios de aceptación:
+* Criterios de aceptación: 
+1. Dado que se han subido 3 o más documentos, cuando el cliente revisa su perfil, entonces debe poder visualizar la "carpeta digital" con cada archivo. 
+2. 
 
-### HU 5: 
-* Estimación:
-* Descripción:
+### HU 5: Notificaciones datos faltantes
+* Estimación: 5 story points
+* Descripción: Como cliente, quiero recibir alertas sobre qué datos de mis documentos no pudieron ser leídos correctamente para corregirlos manualmente de manera inmediata.
 * Vínculo:
-* Criterios de aceptación:
+* Criterios de aceptación: 
+1. Dado que el OCR falló en leer el "RUT" de una liquidación, cuando el cliente llega al paso de confirmación, entonces el sistema debe marcar ese campo en rojo y pedir el ingreso manual. 
+2. Dado que todos los datos fueron extraídos con éxito, cuando el sistema termina el proceso, entonces debe mostrar un mensaje de "Validación Exitosa" sin requerir intervención del usuario.
+
