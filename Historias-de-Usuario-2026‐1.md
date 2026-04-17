@@ -23,12 +23,16 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 * Descripción: Como cliente, quiero escanear o subir mis documentos (cédula de identidad, liquidaciones de sueldo, certificados AFP y contrato de trabajo) para que el sistema extraiga automáticamente mis datos personales y financieros, para evitar errores de tipeo y agilizar el proceso de solicitud.
 * Vínculo:
 * Criterios de aceptación:
+1. Dado que el cliente sube una imagen clara de su liquidación de sueldo, cuando el proceso de carga finaliza, entonces los campos de "RUT" y "Monto Líquido" deben completarse automáticamente en el formulario.
+2. Dado que el archivo subido no es un formato permitido (ej: .txt), cuando el cliente intenta cargarlo, entonces el sistema debe bloquear la subida y mostrar un error indicando formatos válidos (.pdf, .jpg, .png).
 
 ### HU 3: Validación y completado manual de datos faltantes
-* Estimación:
-* Descripción: Como cliente, quiero que el sistema valide los documentos escaneados y me permita completar manualmente los datos que no pudo capturar, para asegurar que mi solicitud tenga toda la información correcta antes de enviarla.
+* Estimación: 3 story points
+* Descripción: Como cliente, quiero que el sistema me permita editar manualmente los campos autocompletados para asegurar que mi solicitud tenga información 100% correcta.
 * Vínculo:
 * Criterios de aceptación:
+1. Dado que el sistema extrajo un RUT incorrecto de la cédula, cuando el cliente hace clic en el campo respectivo, entonces el sistema debe permitir borrar el texto y escribir el RUT correcto manualmente.
+2. Dado que el cliente terminó de editar los datos, cuando presiona "Confirmar datos", entonces el sistema debe guardar los valores ingresados manualmente sobre los que detectó el OCR.
 
 ### HU 4: Generacion de carpeta digital
 * Estimación: 3 story points
@@ -36,13 +40,12 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 * Vínculo:
 * Criterios de aceptación: 
 1. Dado que se han subido 3 o más documentos, cuando el cliente revisa su perfil, entonces debe poder visualizar la "carpeta digital" con cada archivo. 
-2. 
+2. Dado que la carpeta está completa, cuando el ejecutivo encargado de cuentas la abre desde su panel, entonces el sistema debe permitirle descargar todos los documentos comprimidos en un solo archivo
 
 ### HU 5: Notificaciones datos faltantes
 * Estimación: 5 story points
-* Descripción: Como cliente, quiero recibir alertas sobre qué datos de mis documentos no pudieron ser leídos correctamente para corregirlos manualmente de manera inmediata.
+* Descripción: Como cliente, quiero recibir alertas sobre qué datos de mis documentos no pudieron ser leídos correctamente para identificar el error de manera inmediata.
 * Vínculo:
 * Criterios de aceptación: 
-1. Dado que el OCR falló en leer el "RUT" de una liquidación, cuando el cliente llega al paso de confirmación, entonces el sistema debe marcar ese campo en rojo y pedir el ingreso manual. 
-2. Dado que todos los datos fueron extraídos con éxito, cuando el sistema termina el proceso, entonces debe mostrar un mensaje de "Validación Exitosa" sin requerir intervención del usuario.
-
+1. Dado que el sistema no pudo procesar la "Fecha de Vencimiento" del carnet por falta de nitidez, cuando termina el escaneo, entonces el sistema debe mostrar un icono de advertencia al lado del campo vacío.
+2. Dado que todos los datos fueron extraídos con éxito, cuando el sistema termina el proceso, entonces debe mostrar un mensaje de "Validación Exitosa".
