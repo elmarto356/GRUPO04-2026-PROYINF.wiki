@@ -5,6 +5,8 @@ Elementos trabajados
 * [Historias de Usuario](Historias-de-Usuario)
 * [Diagrama de Contexto](Diagrama-de-Contexto-‐-Actualizado)
 * [Modelo de Dominio](Modelo-de-dominio-‐-Actualizado)
+* [Proceso del Cliente](Proceso-del-Cliente)
+
 ***
 
 **2025**
