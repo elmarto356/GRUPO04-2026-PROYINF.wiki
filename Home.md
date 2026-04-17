@@ -4,7 +4,7 @@ Elementos trabajados
 * [SEMAT](SEMAT)
 * [Historias de Usuario](Historias-de-Usuario)
 * [Diagrama de Contexto](Diagrama-de-Contexto-‐-Actualizado)
-* [Modelo de Dominio](Modelo-de-dominio---Actualizado)
+* [Modelo de Dominio](Modelo-de-dominio-‐-Actualizado)
 ***
 
 **2025**
