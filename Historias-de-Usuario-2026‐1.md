@@ -1,4 +1,4 @@
-## ##  Escala de Story Points
+## Escala de Story Points
 Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es complejidad mínima y 8 es máxima
 ‎ ‎ ‎ 
 *  1 - 2 pts‎ ‎ ---> ‎ Tareas visuales o cambios de lógica menores
@@ -7,7 +7,7 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 
 ***
 
-## ##   Historias de Usuario
+## Historias de Usuario
 
 ### HU 1: Sugerencia condiciones optimas
 * Estimación: 5 Story Points.
