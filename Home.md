@@ -2,10 +2,11 @@ Elementos trabajados
 
 **2026**
 * [SEMAT](SEMAT)
-* [Historias de Usuario](Historias-de-Usuario)
+* [Historias de Usuario - Hito 1](Historias-de-Usuario)
 * [Diagrama de Contexto](Diagrama-de-Contexto-‐-Actualizado)
 * [Modelo de Dominio](Modelo-de-dominio-‐-Actualizado)
 * [Proceso del Cliente](Proceso-del-Cliente)
+* [Historias de Usuario - Hito 2](Historias-de-Usuario-2026‐1)
 
 ***
 
