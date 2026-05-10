@@ -1,5 +1,3 @@
-# Hito 3 - Pruebas Unitarias
-
 ## Resultados de las pruebas
 
 | Numero | HU | Endpoint | Prueba | Resultado |
