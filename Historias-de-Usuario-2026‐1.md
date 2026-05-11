@@ -27,16 +27,6 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 2. Dado que el archivo subido no es un formato permitido (ej: .txt), cuando el cliente intenta cargarlo, entonces el sistema debe bloquear la subida y mostrar un error indicando formatos válidos (.pdf, .jpg, .png).
 * Vínculo: P-02 (Integración de captura de datos digitales), P-05 (Captura digital de los documentos).
 
-Estado: En desarrollo, pruebas iniciales realizadas
-
-**Evidencia:** 
-- Captura de pantalla: `ScreenshotTest.png`
-- Pruebas unitarias: `tests/test_ocr.py`
-- Tests: 
-  - `test_imagen_valida`
-  - `test_formato_invalido`
-
-
 ### HU 3: Validación y completado manual de datos faltantes
 * Estimación: 3 story points
 * Descripción: Como cliente, quiero que el sistema me permita editar manualmente los campos autocompletados para asegurar que mi solicitud tenga información 100% correcta.
