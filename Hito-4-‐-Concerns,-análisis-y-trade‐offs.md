@@ -1,9 +1,13 @@
-# Concern 1
-
-
+# Concern 1: Confiabilidad y Exactitud en la extracción automática de datos
+Extraer automáticamente debe de ser confiable y lo suficientemente exacta para evitar el uso de corrección manual
 ## análisis 
+El OCR ya está implementado en el backend, y permite extraer datos básicos a partir de imágenes.
 
+Aún se debe de reforzar la compatibilidad de formatos y complementar el proceso con el desarrollo de la HU.3
 ## trade-off
+Mayor velocidad y comodidad para el cliente
+
+Riesgo de lecturas erróneas dado a mala iluminacion, imagen borrosa o datos incompletos
 
 # Concern 2: Seguridad y Privacidad 
 Garantizar la confidencialidad de las imágenes con información sensible y privada del usuario (liquidación de sueldo, cédulas de identidad, etc..) y evitar algún acceso no autorizado, filtración de información o alteración de datos.  
@@ -21,4 +25,5 @@ A su vez, cargamos más el procesamiento debido a las operaciones de cifrado y d
 ## análisis 
 
 ## trade-off
+
 
