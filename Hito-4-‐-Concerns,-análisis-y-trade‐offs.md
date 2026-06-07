@@ -20,10 +20,13 @@ Se mitigan mayoritariamente las brechas de datos y logramos alta protección de 
 
 A su vez, cargamos más el procesamiento debido a las operaciones de cifrado y descifrado, lo que incrementa levemente la latencia en las respuestas de nuestra API.
 
-# Concern 3
-
+# Concern 3: modificabilidad y flexibilidad en las reglas de negocio del credito
+Garantizar que el sistema sea altamente adaptable a los constantes cambios en las políticas comerciales del banco (como variaciones en los plazos máximos, topes de endeudamiento o nuevas restricciones de aprobación), permitiendo que se actualicen estas reglas de negocio de forma rápida, aislada y sin riesgo de romper el resto de la aplicación.
 ## análisis 
+El diseño actual de la HU 1 (Sugerencia de condiciones óptimas) tiene acoplada la regla de validación (por ejemplo, el tope del 25% del sueldo líquido) directamente dentro de la función lógica del backend.
 
+Para abordar esto, el diseño y logica debe de ser tal de un esquema desacoplado, donde los parametros y reglas de negocio se almacenen en archivos de configuracion separados, evitando alterar el codigo fuente para cada cambio.
 ## trade-off
+Alta mantenibilidad y velocidad de respuesta ante solicitudes de cambio de politicas. 
 
-
+Requiere una mayor abstraccion en el diseño del codigo y la implementacion de capas de lectura adicionales, lo que puede incrementar el desarrollo de la API
