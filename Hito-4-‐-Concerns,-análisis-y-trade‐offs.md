@@ -1,11 +1,12 @@
 # Concern 1: Confiabilidad y Exactitud en la extracción automática de datos
-La H.U. 2 requiere que el sistema extraiga datos automáticamente desde documentos subidos por el cliente. Para que esta historia entregue valor real, la extracción debe ser suficientemente confiable y exacta, de modo que los datos obtenidos puedan usarse con seguridad y no obliguen al usuario a corregir todo manualmente.
+Extraer automáticamente debe ser confiable y lo suficientemente exacto para evitar depender completamente de corrección manual. Este concern es clave para la HU.2, ya que el usuario debe poder confiar en los datos que el sistema obtiene desde sus documentos.
 ## análisis 
-Actualmente, el sistema ya cuenta con un endpoint OCR funcional en backend, expuesto como /api/ocr, que recibe imágenes, valida formatos básicos y utiliza Tesseract en español para extraer texto y luego identificar datos como RUT y monto líquido. Además, el proyecto ya incluye pruebas para un caso válido con imagen .jpg y un caso inválido con archivo .txt, lo que demuestra que la funcionalidad base está operativa.
-
-Sin embargo, el diseño actual todavía aborda este concern solo de manera parcial. Aunque el OCR ya funciona con imágenes, los archivos PDF aún son rechazados con código 422, y la extracción depende de patrones muy específicos del texto reconocido, por lo que puede verse afectada por imágenes borrosas, mala iluminación o documentos con formatos distintos. Por ello, la arquitectura necesita complementarse con validaciones posteriores y con la H.U. 3 de completado manual, para cubrir casos donde la lectura automática no sea suficiente.
+El OCR ya está implementado en el backend y permite extraer datos básicos desde imágenes. Sin embargo, la solución actual todavía presenta limitaciones en compatibilidad de formatos y en la robustez de la lectura, por lo que debe complementarse con validación posterior y con la HU.3 para corregir datos faltantes o mal leídos.
 ## trade-off
-Automatizar la extracción mejora la rapidez del proceso y reduce el esfuerzo manual del cliente. A cambio, aumenta el riesgo de lecturas erróneas o incompletas, especialmente cuando el documento no tiene buena calidad o no sigue el formato esperado por el sistema.
+Se gana rapidez y comodidad para el cliente al automatizar la lectura. A cambio, aumenta el riesgo de lecturas erróneas o incompletas cuando la calidad del documento no es suficiente.
+## riesgo asociado
+Existe el riesgo de que el sistema utilice datos incorrectos como si fueran válidos, afectando la confiabilidad de la funcionalidad.
+
 
 # Concern 2: Seguridad y Privacidad 
 Garantizar la confidencialidad de las imágenes con información sensible y privada del usuario (liquidación de sueldo, cédulas de identidad, etc..) y evitar algún acceso no autorizado, filtración de información o alteración de datos.  
@@ -17,6 +18,9 @@ Debemos asegurarnos de mitigar el riesgo y dar soporte seguro para la HU.2 y HU.
 Se mitigan mayoritariamente las brechas de datos y logramos alta protección de información.
 
 A su vez, cargamos más el procesamiento debido a las operaciones de cifrado y descifrado, lo que incrementa levemente la latencia en las respuestas de nuestra API.
+## riesgo asociado
+Existe el riesgo de exposición de información sensible del usuario si los archivos temporales no se eliminan correctamente o si no se protege adecuadamente su almacenamiento y procesamiento. Esto podría derivar en accesos no autorizados, filtración de datos personales o uso indebido de documentos privados.
+
 
 # Concern 3: modificabilidad y flexibilidad en las reglas de negocio del credito
 Garantizar que el sistema sea altamente adaptable a los constantes cambios en las políticas comerciales del banco (como variaciones en los plazos máximos, topes de endeudamiento o nuevas restricciones de aprobación), permitiendo que se actualicen estas reglas de negocio de forma rápida, aislada y sin riesgo de romper el resto de la aplicación.
@@ -28,3 +32,5 @@ Para abordar esto, el diseño y logica debe de ser tal de un esquema desacoplado
 Alta mantenibilidad y velocidad de respuesta ante solicitudes de cambio de politicas. 
 
 Requiere una mayor abstraccion en el diseño del codigo y la implementacion de capas de lectura adicionales, lo que puede incrementar el desarrollo de la API
+## riesgo asociado
+Existe el riesgo de que un cambio futuro en las políticas del crédito obligue a modificar directamente el código del backend, aumentando la probabilidad de errores y afectando funcionalidades ya implementadas. Esto puede volver más lenta la evolución del sistema y dificultar la mantención de la HU 1 en el tiempo.
