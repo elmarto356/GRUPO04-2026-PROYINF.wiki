@@ -1,13 +1,11 @@
 # Concern 1: Confiabilidad y Exactitud en la extracción automática de datos
-Extraer automáticamente debe de ser confiable y lo suficientemente exacta para evitar el uso de corrección manual
+La H.U. 2 requiere que el sistema extraiga datos automáticamente desde documentos subidos por el cliente. Para que esta historia entregue valor real, la extracción debe ser suficientemente confiable y exacta, de modo que los datos obtenidos puedan usarse con seguridad y no obliguen al usuario a corregir todo manualmente.
 ## análisis 
-El OCR ya está implementado en el backend, y permite extraer datos básicos a partir de imágenes.
+Actualmente, el sistema ya cuenta con un endpoint OCR funcional en backend, expuesto como /api/ocr, que recibe imágenes, valida formatos básicos y utiliza Tesseract en español para extraer texto y luego identificar datos como RUT y monto líquido. Además, el proyecto ya incluye pruebas para un caso válido con imagen .jpg y un caso inválido con archivo .txt, lo que demuestra que la funcionalidad base está operativa.
 
-Aún se debe de reforzar la compatibilidad de formatos y complementar el proceso con el desarrollo de la HU.3
+Sin embargo, el diseño actual todavía aborda este concern solo de manera parcial. Aunque el OCR ya funciona con imágenes, los archivos PDF aún son rechazados con código 422, y la extracción depende de patrones muy específicos del texto reconocido, por lo que puede verse afectada por imágenes borrosas, mala iluminación o documentos con formatos distintos. Por ello, la arquitectura necesita complementarse con validaciones posteriores y con la H.U. 3 de completado manual, para cubrir casos donde la lectura automática no sea suficiente.
 ## trade-off
-Mayor velocidad y comodidad para el cliente
-
-Riesgo de lecturas erróneas dado a mala iluminacion, imagen borrosa o datos incompletos
+Automatizar la extracción mejora la rapidez del proceso y reduce el esfuerzo manual del cliente. A cambio, aumenta el riesgo de lecturas erróneas o incompletas, especialmente cuando el documento no tiene buena calidad o no sigue el formato esperado por el sistema.
 
 # Concern 2: Seguridad y Privacidad 
 Garantizar la confidencialidad de las imágenes con información sensible y privada del usuario (liquidación de sueldo, cédulas de identidad, etc..) y evitar algún acceso no autorizado, filtración de información o alteración de datos.  
