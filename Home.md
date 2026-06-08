@@ -9,6 +9,7 @@ Elementos trabajados
 * [Proceso del Cliente](Proceso-del-Cliente)
 * [Pruebas Unitarias - Hito 3](Hito-3-‐-Pruebas-Unitarias)
 * [Concerns, análisis y trade-offs - Hito 4](Hito-4-‐-Concerns,-análisis,-trade‐offs-y-riesgos-asociados)
+* [Revisión Historias de Usuario 2026‐1 - Hito 4](Hito-4-‐-Revisión-Historias-de-Usuario-2026‐1)
 
 Optimizar el proceso de préstamos de consumo transformándolo en una plataforma 100% digital, inteligente y asistida. Eliminando por completo los procesos presenciales y la carga manual del usuario, con el fin de disminuir en un 70% el tiempo promedio de tramitación mediante la automatización en la captura de datos y la entrega de ofertas proactivas, manteniendo estrictos estándares de seguridad legal.
 
