@@ -7,7 +7,7 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 
 ***
 
-[Link de Acceso a tablero](https://tablero-digital.dcc.uchile.cl/invite/board/202/4581ae4e0bcba5b7)### 
+[Link de Acceso a tablero](https://tablero-digital.dcc.uchile.cl/invite/board/202/4581ae4e0bcba5b7)
 
 ## Historias de Usuario
 
