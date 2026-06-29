@@ -18,8 +18,9 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 * Justificación:
 
 ### HU 3: Validación y completado manual de datos faltantes
-* Estimación: 
-* Justificación:
+* Estimación: 3 pts
+* Se mantiene la  estimacion
+* Justificación: Dado a que no es un simple cambio visual, y requiere logica, manejar estados vinculados a lo extraido por el OCR, sin ser de una alta complejidad de implementar, se decidio por mantener los 3 puntos. 
 
 ### HU 4: Generación de carpeta digital
 * Estimación: 
