@@ -5,6 +5,9 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 *  3 - 5 pts‎ ‎ ---> ‎ Lógica de cálculo o manejo de archivos
 *  8 pts ‎ ‎ ‎ ‎ ‎ ---> ‎ Algoritmos complejos o integraciones de backend pesadas
 
+
+Se decidió mantener la misma escala de Story Points utilizada en el Hito 2. Esta decisión se tomó porque la escala original siguió siendo útil para diferenciar adecuadamente entre tareas simples, tareas de complejidad media y funcionalidades de mayor dificultad técnica.
+
 ***
 
 ## Historias de Usuario
