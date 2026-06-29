@@ -28,5 +28,7 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 
 
 ### HU 5: Notificaciones datos faltantes
-* Estimación: 
-* Justificación:
+* Estimación: 2 pts
+* Disminuye la estimacion
+* Justificación: En hitos anteriores, se sobre estimo la HU pensando en detectar y procesar un error, cuando ya en la HU 2 se encarga de fallar o cargar los documentos. Dado a esto, esta HU solo requiere una reaccion a los resultados, mostrando algun tipo de señal clara que indique advertencia. 
+Al ser una tarea altamente visual y vinculada casi que exclusivamente a la interfaz, se disminuye a 2 pts de prioridad
