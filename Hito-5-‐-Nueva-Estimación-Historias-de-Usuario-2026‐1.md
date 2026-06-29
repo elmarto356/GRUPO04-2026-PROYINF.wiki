@@ -9,13 +9,11 @@ Para la estimación se utilizó una escala basada en Fibonacci (1-8), donde 1 es
 
 ## Historias de Usuario
 
-### HU 1: Sugerencia condiciones optimas
-* Estimación: 
-* Justificación:
+### HU 1: Sugerencia condiciones óptimas _[Implementada]_
+La estimación inicial fue precisa, ya que se consideró una complejidad en base a la lógica de cálculo, la que finalmente fue implementada exitosamente. La funcionalidad quedó resuelta principalmente mediante una validación matemática que compara la cuota calculada con el 25% del sueldo ingresado por el usuario, mostrando luego un mensaje en la interfaz. Debido a esto, la estimación original resultó correcta respecto al trabajo real, ya que no se requirió una lógica avanzada de recomendación automática ni un algoritmo más complejo de búsqueda de condiciones óptimas.
 
-### HU 2: Captura digital de documentos
-* Estimación: 
-* Justificación:
+### HU 2: Captura digital de documentos _[Implementada]_
+La estimación inicial sí fue adecuada, ya que la implementación implicó un mayor nivel de complejidad técnica. Esta HU requirió manejo de archivos, procesamiento mediante OCR, extracción de texto desde documentos, validación de formatos y búsqueda de datos relevantes como RUT y sueldo líquido. Por lo tanto, el esfuerzo realizado fue coherente con una estimación alta, debido a la integración de procesamiento de archivos y lógica backend más compleja.
 
 ### HU 3: Validación y completado manual de datos faltantes
 * Estimación: 3 pts
