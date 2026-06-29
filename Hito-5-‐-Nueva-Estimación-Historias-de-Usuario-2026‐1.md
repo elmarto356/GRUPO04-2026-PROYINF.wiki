@@ -24,8 +24,9 @@ La estimación inicial sí fue adecuada, ya que la implementación implicó un m
 * Justificación: Dado a que no es un simple cambio visual, y requiere logica, manejar estados vinculados a lo extraido por el OCR, sin ser de una alta complejidad de implementar, se decidio por mantener los 3 puntos. 
 
 ### HU 4: Generación de carpeta digital
-* Estimación: 
-* Justificación:
+* Estimación: 5pts
+* Alza de estimacion
+* Justificación: El motivo del incremento de estimacion, es el segundo criterio de aceptacion, el cual incluye comprimir y empaquetar multiples archivos guardados en el backend y la base de datos, lo que implica una implementacion avanzada de archivos del servidor junto a una compresion en tiempo real, optimizacion de memoria, generacion de descargas y manejo de multiples concurrencias. Todo esto se puede clasificar como un manejo de archivos y calculo complejo, por lo que queda perfecto en la frontera entre complejidad media y alta.
 
 
 ### HU 5: Notificaciones datos faltantes
